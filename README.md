@@ -1,0 +1,1 @@
+# squishbox-releases
